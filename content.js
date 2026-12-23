@@ -4,7 +4,7 @@ window.ARCHIVE = {
     role: "Art theory student & aspiring screenwriter",
     tagline: "A personal archive",
     introduction: "Things I notice, read, and write.",
-    about: [I’m an undergraduate student studying art theory at Korea National University of Arts. I’m particularly interested in how digital platforms shape museum experiences and how visitors participate in cultural production. I’m also studying screenwriting and currently working on a one-off television drama.],
+    about: ["I’m an undergraduate student studying art theory at Korea National University of Arts. I’m particularly interested in how digital platforms shape museum experiences and how visitors participate in cultural production. I’m also studying screenwriting and currently working on a one-off television drama."],
     education: [
       {school: "Korea National University of Arts", detail: "School of Visual Arts · Art Theory"},
     ],
